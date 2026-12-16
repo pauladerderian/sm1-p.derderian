@@ -1,5 +1,11 @@
 /* ===== FONTS ==== */
-@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap");
+
+/* Visible focus for keyboard navigation */
+:focus-visible {
+    outline: 3px solid #1a5650;
+    outline-offset: 3px;
+}
 
 /* === BASE ==== */
 * {
@@ -8,17 +14,19 @@
     box-sizing: border-box;
 }
 
-html { min-width: 320px; }
+html {
+    min-width: 320px;
+}
 
 body {
     font-family: "Nunito", sans-serif;
     color: #131834;
-    background-color: #DCEDF3;
+    background-color: #dcedf3;
 }
 
 /* === HEADER AND NAV === */
 header {
-    background-color: #DCEDF3;
+    background-color: #dcedf3;
     position: relative;
     overflow: visible;
 }
@@ -32,8 +40,8 @@ nav {
     position: absolute;
     top: -100%;
     left: 16px;
-    background-color: #FDCD16;
-    color:#131834;
+    background-color: #fdcd16;
+    color: #131834;
     padding: 8px 16px;
     border-radius: 8px;
     font-weight: 700;
@@ -128,7 +136,7 @@ header a {
     align-items: center;
     justify-content: center;
     gap: 20px;
-    background-color: #1A5650;
+    background-color: #1a5650;
     padding: 16px;
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.2);
 }
@@ -190,8 +198,7 @@ header a {
     font-family: "Nunito", sans-serif;
     font-size: 1rem;
     background-color: white;
-    outline: none;
-    color: #5A5E75;
+    color: #5a5e75;
 }
 
 .search-wrapper img {
@@ -271,8 +278,12 @@ header a {
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
 }
 
-.card1-top { padding: 24px; }
-.card2-top { padding: 16px 8px; }
+.card1-top {
+    padding: 24px;
+}
+.card2-top {
+    padding: 16px 8px;
+}
 
 .card1-top,
 .card2-top {
@@ -289,7 +300,7 @@ header a {
 }
 
 .card1-title h3 {
-    color: #1A5650;
+    color: #1a5650;
     font-size: 1.1rem;
 }
 
@@ -311,7 +322,7 @@ header a {
 
 .card1-bottom,
 .card2-bottom {
-    background-color: #1A5650;
+    background-color: #1a5650;
     padding: 16px 24px;
     display: flex;
     align-items: center;
@@ -383,7 +394,7 @@ header a {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    color:#1A5650;
+    color: #1a5650;
     font-size: 1.1rem;
 }
 
@@ -396,7 +407,7 @@ header a {
     border-radius: 8px;
     border: 8px solid #131834;
     object-fit: cover;
-    height: 200px
+    height: 200px;
 }
 
 .card3-bottom {
@@ -517,7 +528,6 @@ form {
     font-size: 1rem;
     background-color: white;
     color: #131834;
-    outline: none;
 }
 
 .form-group textarea {
@@ -526,11 +536,11 @@ form {
 
 .form-hint {
     font-size: 0.85rem;
-    color: #5A5E75;
+    color: #5a5e75;
 }
 
 .btn {
-    background-color: #FDCD16;
+    background-color: #fdcd16;
     border: 1px solid #131834;
     color: #131834 !important;
     border-radius: 16px;
@@ -576,7 +586,7 @@ form {
 }
 
 .buttons .btn {
-    background-color: #FDCD16;
+    background-color: #fdcd16;
     border: 1px solid #131834;
     color: #131834 !important;
     border-radius: 16px;
@@ -601,7 +611,7 @@ form {
 }
 
 .soon-text p {
-    font-size: 1.1rem; 
+    font-size: 1.1rem;
 }
 
 .soon-newsletter {
@@ -631,8 +641,6 @@ form {
     color: #131834;
 }
 
-
-
 /* === DID YOU KNOW === */
 
 .did-you-know {
@@ -653,7 +661,7 @@ form {
 }
 
 .dyk-header {
-    background-color: #FDCD16;
+    background-color: #fdcd16;
     padding: 16px;
     text-align: center;
     border-radius: 8px 8px 0 0;
@@ -698,13 +706,13 @@ form {
 /* === FOOTER === */
 
 footer {
-    background-color: #1A5650;
+    background-color: #1a5650;
     padding: 40px 16px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 32px;
-    box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.2) ;
+    box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.2);
 }
 
 .footer-logo {
@@ -746,13 +754,12 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 100%
+    width: 100%;
 }
 
 .footer-middle .footer-section {
     align-items: center;
 }
-
 
 /* === SOCIAL === */
 .social-icons {
@@ -760,7 +767,9 @@ footer {
     gap: 60px;
 }
 
-.social-icons img { width: 44px; }
+.social-icons img {
+    width: 44px;
+}
 
 /* === CONTACT === */
 .footer-contact {
@@ -862,8 +871,7 @@ footer {
 
 /* =========================== TABLET =========================== */
 @media (min-width: 768px) {
-
-/* === MAIN PAGE === */
+    /* === MAIN PAGE === */
 
     .card2 {
         max-width: 900px;
@@ -919,50 +927,49 @@ footer {
         gap: 24px;
     }
 
-/* === EXHIBITIONS === */
+    /* === EXHIBITIONS === */
 
-.card3-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px 56px;
-    padding: 24px 40px;
-}
+    .card3-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 56px;
+        padding: 24px 40px;
+    }
 
-/* === AT THE MUSEUM === */
+    /* === AT THE MUSEUM === */
 
-.accessibility .card3-container,
-.explore-more .card3-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    padding: 24px 16px;
-}
+    .accessibility .card3-container,
+    .explore-more .card3-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        padding: 24px 16px;
+    }
 
-.accessibility .card3 {
-    display: flex;
-    flex-direction: column;
-}
+    .accessibility .card3 {
+        display: flex;
+        flex-direction: column;
+    }
 
-.accessibility .card3-top,
-.explore-more .card3-top {
-    padding: 16px 16px 0;
-    gap: 0;
-}
+    .accessibility .card3-top,
+    .explore-more .card3-top {
+        padding: 16px 16px 0;
+        gap: 0;
+    }
 
-.accessibility .card3-bottom {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex: 1;
-}
+    .accessibility .card3-bottom {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        flex: 1;
+    }
 
-.explore-more .card3-container {
-    max-width: 100%;
-    gap: 16px;
-}
+    .explore-more .card3-container {
+        max-width: 100%;
+        gap: 16px;
+    }
 
-
-/* === FOOTER === */
+    /* === FOOTER === */
 
     .footer-logo .logo-small,
     .footer-logo .logo-big {
@@ -978,7 +985,9 @@ footer {
         gap: 80px;
     }
 
-    .footer-middle .footer-section { align-items: flex-start; }
+    .footer-middle .footer-section {
+        align-items: flex-start;
+    }
 
     .footer-middle .footer-section h3 {
         text-align: center;
@@ -998,12 +1007,10 @@ footer {
         gap: 64px 60px;
         justify-items: center;
     }
-
 }
 
 /* =========================== DESKTOP =========================== */
 @media (min-width: 1024px) {
-
     /* === TOP INFO BAR === */
     .nav-info-bar {
         display: flex;
@@ -1011,7 +1018,7 @@ footer {
         margin-top: 0px;
         gap: 60px;
         padding: 16px 40px;
-        background-color: white;;
+        background-color: white;
     }
 
     .info-item {
@@ -1043,7 +1050,7 @@ footer {
         padding: 24px 40px 24px 60px;
         width: 100%;
         gap: 24px;
-        box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.1)
+        box-shadow: 0px -4px 4px rgba(0, 0, 0, 0.1);
     }
 
     .nav-middle .logo-text {
@@ -1089,7 +1096,7 @@ footer {
         display: flex;
         justify-content: center;
         gap: 160px;
-        background-color: #1A5650;
+        background-color: #1a5650;
         padding: 24px 32px;
         width: 100%;
     }
@@ -1111,24 +1118,24 @@ footer {
         white-space: normal;
         text-align: left;
         max-width: 450px;
-}
+    }
 
     /* === THIS WEEK  === */
 
-.this-week,
-.adventure {
-    padding: 64px 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+    .this-week,
+    .adventure {
+        padding: 64px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 
-.this-week h2,
-.adventure h2 {
-    font-size: 2.5rem;
-    text-align: center;
-    margin-bottom: 64px;
-}
+    .this-week h2,
+    .adventure h2 {
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 64px;
+    }
 
     .card1-container {
         flex-direction: row;
@@ -1150,12 +1157,14 @@ footer {
         flex-direction: column;
     }
 
-    .card1-date { 
-        margin-top: auto; 
+    .card1-date {
+        margin-top: auto;
         font-size: 1rem;
-}
+    }
 
-    .card1-title h3 { font-size: 1.2rem; }
+    .card1-title h3 {
+        font-size: 1.2rem;
+    }
 
     /* === ADVENTURE === */
 
@@ -1173,7 +1182,9 @@ footer {
         align-items: center;
     }
 
-    .card2-top > p { display: none; }
+    .card2-top > p {
+        display: none;
+    }
 
     .card2-top img {
         width: 50%;
@@ -1228,7 +1239,7 @@ footer {
     .page-title {
         font-size: 3rem;
     }
-    
+
     .card3-container {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -1270,7 +1281,6 @@ footer {
         font-size: 1.3rem;
         text-align: center;
         line-height: 1.8;
-        
     }
 
     /* === AT THE MUSEUM === */
@@ -1298,7 +1308,7 @@ footer {
     .explore-more .card3-container {
         max-width: 1200px;
         gap: 40px;
-        padding:  24px 40px;
+        padding: 24px 40px;
     }
 
     .accessibility .card3-container {
@@ -1348,9 +1358,7 @@ footer {
         font-size: 1.2rem;
     }
 
-
     /* === FOOTER === */
-
 
     footer {
         flex-direction: column;
@@ -1396,7 +1404,7 @@ footer {
         gap: 400px;
     }
 
-    .footer-middle .footer-section { 
+    .footer-middle .footer-section {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -1415,11 +1423,10 @@ footer {
     .opening-hours p {
         font-size: 1rem;
     }
-    
 
-.footer-middle .footer-section:last-child .opening-hours {
-    min-width: 280px;
-}
+    .footer-middle .footer-section:last-child .opening-hours {
+        min-width: 280px;
+    }
 
     .footer-section {
         width: 100%;
