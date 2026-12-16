@@ -278,6 +278,10 @@ header a {
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
 }
 
+.card1 {
+    border-top: 6px solid #fdcd16;
+}
+
 .card1-top {
     padding: 24px;
 }
@@ -335,6 +339,31 @@ header a {
 .card2-bottom span {
     color: white;
     font-size: 1rem;
+}
+
+.card2-bottom {
+    background-color: #fdcd16;
+}
+
+.card2-bottom span {
+    color: #131834;
+    font-weight: bold;
+}
+
+.card2-bottom .arrow img {
+    filter: brightness(0);
+}
+
+.card1-bottom:hover {
+    background-color: #fdcd16;
+}
+
+.card1-bottom:hover span {
+    color: #131834;
+}
+
+.card1-bottom:hover .arrow img {
+    filter: brightness(0);
 }
 
 .arrow {
@@ -661,7 +690,7 @@ form {
 }
 
 .dyk-header {
-    background-color: #fdcd16;
+    background-color: #1a5650;
     padding: 16px;
     text-align: center;
     border-radius: 8px 8px 0 0;
@@ -670,7 +699,7 @@ form {
 }
 
 .dyk-header h3 {
-    color: #131834;
+    color: white;
     font-size: 1.4rem;
 }
 
