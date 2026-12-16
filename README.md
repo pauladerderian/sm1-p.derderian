@@ -19,6 +19,7 @@ Main features:
 - Semantic HTML5 structure
 - Accessibility considerations (WCAG): skip link, visible focus styles, alt text, labelled form fields
 - Valid HTML and CSS (W3C)
+  **Note on validation:** all pages pass the W3C HTML validator with no errors or warnings. The validator shows some "Info" messages about trailing slashes on void elements (for example `<meta ... />`). These are added automatically by Prettier, my code formatter, and have no effect on how the page works, so I chose to keep them.
 - Fun "Did you know...?" facts with illustrated characters on every page
 
 ### Pages
