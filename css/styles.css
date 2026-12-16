@@ -279,7 +279,7 @@ header a {
 }
 
 .card1 {
-    border-top: 6px solid #fdcd16;
+    border-top: 6px solid #1a5650;
 }
 
 .card1-top {
@@ -326,7 +326,7 @@ header a {
 
 .card1-bottom,
 .card2-bottom {
-    background-color: #1a5650;
+    background-color: #fdcd16;
     padding: 16px 24px;
     display: flex;
     align-items: center;
@@ -337,7 +337,8 @@ header a {
 
 .card1-bottom span,
 .card2-bottom span {
-    color: white;
+    color: #131834;
+    font-weight: bold;
     font-size: 1rem;
 }
 
@@ -350,12 +351,14 @@ header a {
     font-weight: bold;
 }
 
+.card1-bottom .arrow img,
 .card2-bottom .arrow img {
     filter: brightness(0);
 }
 
-.card1-bottom:hover {
-    background-color: #fdcd16;
+.card1-bottom:hover,
+.card2-bottom:hover {
+    background-color: #e6b800;
 }
 
 .card1-bottom:hover span {
@@ -1513,7 +1516,8 @@ footer {
     }
 }
 
-/* === ADVENTURE + DID YOU KNOW, side by side on desktop === */
+/* === ADVENTURE + DID YOU KNOW === */
+/* Both cards share the same structure: colored header, content, bottom bar. */
 
 .adventure-cards {
     display: flex;
@@ -1526,40 +1530,74 @@ footer {
     padding: 0;
 }
 
+.card-header {
+    background-color: #1a5650;
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #131834;
+}
+
+.card-header h3 {
+    color: white;
+    font-size: 1.4rem;
+}
+
+.adventure-cards .dyk-header {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.adventure-cards .dyk-card {
+    border-radius: 8px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+}
+
+.adventure-cards .dyk-footer {
+    margin: 0;
+    padding: 16px 24px;
+    background-color: #dcedf3;
+    border-top: 1px solid #131834;
+    font-weight: 700;
+}
+
 @media (min-width: 1024px) {
+    .card-header h3,
+    .adventure-cards .dyk-header h3 {
+        font-size: 1.4rem;
+    }
+
     .adventure-cards {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 40px;
-        max-width: 1200px;
+        gap: 104px;
+        max-width: 1440px;
         margin: 0 auto;
         align-items: stretch;
     }
 
-    .adventure-cards .card2 {
+    .adventure-cards .card2,
+    .adventure-cards .dyk-card {
         display: flex;
         flex-direction: column;
+        height: 100%;
+    }
+
+    .adventure-cards .card2-top,
+    .adventure-cards .dyk-body {
+        flex: 1;
     }
 
     .adventure-cards .card2-top {
-        flex: 1;
         flex-direction: column;
         align-items: stretch;
     }
 
     .adventure-cards .card2-top img {
         width: 100%;
-        height: 280px;
-    }
-
-    .adventure-cards .dyk-card {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
+        height: 240px;
     }
 
     .adventure-cards .dyk-body {
-        flex: 1;
         padding: 32px;
     }
 
@@ -1571,4 +1609,207 @@ footer {
     .adventure-cards .dyk-body img {
         width: 120px;
     }
+
+    .adventure-cards .dyk-footer {
+        margin: 0;
+        font-size: 1.1rem;
+        padding: 24px;
+    }
+}
+
+/* === MODERN CARDS (all pages) === */
+
+.card1,
+.card2,
+.card3,
+.dyk-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow:
+        0 1px 3px rgba(19, 24, 52, 0.08),
+        0 8px 24px rgba(19, 24, 52, 0.1);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Clickable cards lift a little on hover */
+.card1:hover,
+.card2:hover,
+.card3-link:hover .card3 {
+    transform: translateY(-4px);
+    box-shadow:
+        0 2px 6px rgba(19, 24, 52, 0.1),
+        0 16px 32px rgba(19, 24, 52, 0.14);
+}
+
+/* No divider lines inside the cards */
+.card1,
+.card1-bottom,
+.card2-bottom,
+.card-header,
+.dyk-header,
+.dyk-footer {
+    border: none;
+}
+
+/* More space inside the event cards */
+.card1-top {
+    padding: 32px;
+}
+
+/* Images without the thick frame */
+.card3-img {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+    .card1,
+    .card2,
+    .card3,
+    .dyk-card {
+        transition: none;
+    }
+}
+
+/* === EXHIBITION PILLS + STACKED OCTOPUS === */
+
+.adventure-cards .card2-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.adventure-cards .card2-list li {
+    background-color: #dcedf3;
+    color: #131834;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    border-radius: 999px;
+}
+
+.adventure-cards .dyk-body {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 24px;
+}
+
+.adventure-cards .dyk-body img {
+    order: -1;
+    width: 140px;
+}
+
+.adventure-cards .dyk-text {
+    min-width: 0;
+}
+
+@media (min-width: 1024px) {
+    .adventure-cards .card2-content {
+        gap: 16px;
+    }
+
+    .adventure-cards .card2-content::before {
+        margin-bottom: 0;
+    }
+
+    .adventure-cards .dyk-body img {
+        width: 180px;
+    }
+}
+
+/* "Ask our staff" as a simple note at the bottom of the card */
+.adventure-cards .dyk-footer {
+    background-color: white;
+    border-top: none;
+    padding-top: 0;
+}
+
+/* === PLAN YOUR VISIT CARDS === */
+/* Same structure as the homepage cards: green header, image, text, yellow button. */
+
+.visit-cards .card3 {
+    display: flex;
+    flex-direction: column;
+    min-height: unset;
+}
+
+.card-header h2 {
+    color: white;
+    font-size: 1.4rem;
+}
+
+.visit-cards .card3-img {
+    border-radius: 0;
+}
+
+.visit-cards .card3-bottom {
+    flex: 1;
+    justify-content: center;
+    padding: 24px;
+}
+
+.visit-cards .card2-bottom {
+    justify-content: center;
+    gap: 24px;
+}
+
+@media (min-width: 1024px) {
+    .card-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .visit-cards .card3-img {
+        height: 300px;
+    }
+
+    .visit-cards .card2-bottom span {
+        font-size: 1.2rem;
+    }
+}
+
+/* === DID YOU KNOW AS A CARD ON EXHIBITIONS === */
+
+.card3-container .dyk-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card3-container .dyk-header {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.card3-container .dyk-body {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 24px;
+    padding: 32px;
+}
+
+.card3-container .dyk-body img {
+    order: -1;
+    width: 160px;
+}
+
+.card3-container .dyk-text {
+    flex: 0;
+    min-width: 0;
+}
+
+.card3-container .dyk-footer {
+    margin: 0;
+    padding: 0 24px 24px;
+    background-color: white;
+    font-weight: 700;
+    text-align: center;
 }
