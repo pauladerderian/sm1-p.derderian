@@ -1,96 +1,101 @@
-# SM1-P.DERDERIAN
-**Community Science Museum**
+# Community Science Museum
 
-A responsive, multi-page website for a fictional science museum aimed at children aged 6-15 and their families.
+![Community Science Museum homepage](images/readme-screenshot.webp)
 
-Built as a vocational school projet for a front-end web development program.
+A responsive, multi-page website for a fictional science museum, made for children aged 6–15 and their families.
 
+[View the live site](https://pauladerderian.github.io/sm1-p.derderian/)
 
+## Description
 
-**Description**
+This website was built as Semester Project 1 in my Front-End Development studies at Noroff. I designed it in Figma and built it with HTML and CSS only.
 
-The Community Science Museum website is designed to inform visitors about the museum's exhibitions, events, services, and how to plan their visit. The design is child-friendly and accessible, with a focus on clarity and ease of navigation.
+The site tells visitors about the museum's exhibitions, events and services, and helps them plan their visit. The design is child-friendly and accessible, with a focus on clarity and easy navigation.
 
+Main features:
 
+- Mobile-first responsive design (mobile, tablet and desktop)
+- CSS-only burger menu with dropdown navigation
+- Semantic HTML5 structure
+- Accessibility considerations (WCAG): skip link, visible focus styles, alt text, labelled form fields
+- Valid HTML and CSS (W3C)
+- Fun "Did you know...?" facts with illustrated characters on every page
 
-**Built With**
+### Pages
+
+- **Home:** hero section, events this week, exhibitions and a fun fact
+- **Plan Your Visit:** location, free entry, school trips and guided tours
+- **At the Museum:** services, accessibility and facilities
+- **Exhibitions:** overview of the current exhibitions
+- **Contact Us:** contact form with confirmation page
+- **Coming Soon:** placeholder page with newsletter signup
+- **Confirmation / Newsletter Confirmation:** confirmation pages after sending a form
+
+### Improvements (Portfolio 1)
+
+For my portfolio, I reviewed the project again, used my teacher's feedback and focused on accessibility, cleaner code and a more modern design.
+
+**Based on teacher feedback:**
+
+- Removed the unnecessary `aria-label` on the menu label (it already has visible text)
+- Fixed a broken link to the contact page
+- Moved the stylesheet into a `css/` folder
+- Compressed the hero image from 628 KB to 69 KB (WebP)
+- Used colour more boldly: yellow for all buttons, green for card headers
+
+**My own improvements:**
+
+- Added visible focus styles for keyboard users
+- Gave the search field an accessible name
+- Made page titles consistent
+- Removed tracked `.DS_Store` files
+- Modernised all cards: soft shadows, no borders, rounded corners and a hover effect
+- Gave all cards the same structure (green header, content, yellow button) so the design is consistent across pages
+- Rebuilt the Plan Your Visit cards so only the button is a link, with clear text like "Book a school trip"
+- Added the exhibitions and "Did you know...?" section to every page, and showed exhibition topics as pills
+- Refactored the CSS following DRY: colour variables, shared rules, no duplicate selectors and no `!important`
+
+## Built With
 
 - HTML5
-
 - CSS3
+- [Figma](https://www.figma.com/) for the design
 
-- No JavaScript
+No JavaScript, frameworks or libraries were used.
 
-**AI Log**
+## Getting Started
 
-Tool used: ChatGPT
-Date: 22 April to 29 April 2026
-Purpose: Assisted with simplyfying copy for the website.
+### Installing
 
-Tool used: Figma
-Date: 22 April to 29 April 2026
-Purpose: Generated characters for the Did you know...? section.
+1. Clone the repo:
 
-Tool used: Claude
-Date: 29 April to 16 May 2026
-Purpose: Provided guidance on CSS layout and responsive design issues, helped debug HTML and Git errors, assisted with simplifying copy for the website.
+```bash
+git clone https://github.com/pauladerderian/sm1-p.derderian.git
+```
 
+2. No dependencies to install. The project uses plain HTML and CSS.
 
+### Running
 
+Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
-**Features**
+## Contributing
 
-- Mobile-first responsive design (mobile, tablet, desktop)
+This is a school project, so I'm not taking contributions. Feedback is very welcome though. Feel free to open an issue or contact me.
 
-- CSS-only burger menu with dropdown navigation
+## Contact
 
-- CSS-only search bar
+[My front-end portfolio](https://pauladerderian.github.io/your-portfolio-repo/)
 
-- Semantic HTML5 structure
+[My UX/UI portfolio](https://pauladerderian.com)
 
-- WCAG accessibility considerations
+[My LinkedIn page](https://www.linkedin.com/in/pauladerderianjuarez/)
 
-- W3C validated HTML and CSS
+## Acknowledgments
 
-
-
-**Pages**
-
-Home — Hero section, upcoming events, and featured exhibitions
-
-At the Museum — Services, accessibility info, and facilities
-
-Plan Your Visit — Opening hours, location, and visitor information
-
-Exhibitions — Overview of current exhibitions
-
-Contact Us — Contact form with confirmation page
-
-Coming Soon — Placeholder page with newsletter signup
-
-Confirmation — Form submission confirmation
-
-Newsletter Confirmation — Newsletter signup confirmation
-
-
-
-**How to Run**
-
-Open index.html in a browser, or visit the live site via GitHub Pages.
-
-
-
-**Status**
-
-School project
-
-
-**Live URL**
-
-https://pauladerderian.github.io/sm1-p.derderian/ 
-
-
-**Author**
-
-Paula Derderian Juarez
-
+- My teachers at Noroff for their feedback.
+- AI use:
+    - ChatGPT (April 2026): helped simplify the copy for the website.
+    - Figma AI (April 2026): generated the characters for the "Did you know...?" section.
+    - Claude (April–May 2026): guidance on CSS layout and responsive design, and help debugging HTML and Git errors.
+    - Claude (December 2026): helped me review the project for my portfolio improvements, polished the CSS and test the changes.
