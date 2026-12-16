@@ -1512,3 +1512,63 @@ footer {
         flex-wrap: nowrap;
     }
 }
+
+/* === ADVENTURE + DID YOU KNOW, side by side on desktop === */
+
+.adventure-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+}
+
+.adventure-cards .did-you-know {
+    padding: 0;
+}
+
+@media (min-width: 1024px) {
+    .adventure-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: stretch;
+    }
+
+    .adventure-cards .card2 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .adventure-cards .card2-top {
+        flex: 1;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .adventure-cards .card2-top img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .adventure-cards .dyk-card {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .adventure-cards .dyk-body {
+        flex: 1;
+        padding: 32px;
+    }
+
+    .adventure-cards .dyk-text {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .adventure-cards .dyk-body img {
+        width: 120px;
+    }
+}
